@@ -113,11 +113,6 @@ Key packages used:
 ## Platform Support
 
 - ✅ Android
-- ✅ iOS
-- ✅ Web
-- ✅ Windows
-- ✅ macOS
-- ✅ Linux
 
 ## Features Breakdown
 
